@@ -60,6 +60,10 @@ The taxonomy formed based on existing work/benchmarks is depicted above. Each of
 | Arabic-Gsm8k | Arabic-Gsm8k| Reasoning| [data](https://huggingface.co/datasets/Omartificial-Intelligence-Space/Arabic-gsm8k)| Public |
 | Hajj-FQA | Hajj-FQA: A benchmark Arabic dataset for developing question-answering systems on Hajj fatwas| Religion | [paper](https://link.springer.com/article/10.1007/s44443-025-00128-w)| Private |
 | MedAraBench | MedAraBench: Large-scale Arabic Medical Question Answering Dataset and Benchmark | Medical | [paper](https://arxiv.org/pdf/2602.01714) • [repo](https://github.com/nyuad-cai/MedAraBench)| Public |
+| Dubai-Property-QA | 116 parallel EN/AR regulatory QA items on Dubai property fees, mortgage caps, and tenancy laws with cited official sources | Real Estate / Law | [data](https://huggingface.co/datasets/taza-ae/dubai-property-qa) • [repo](https://github.com/taza-ae/dubai-property-qa) • [portal](https://taza.ae/open-data/) | Public (CC BY 4.0) |
+| UAE-Place-Names-Bench | Cross-lingual AR↔EN retrieval and matching benchmark across 394 official UAE place names and spelling variants | Geography / Retrieval | [data](https://huggingface.co/datasets/taza-ae/uae-place-names-bench) • [repo](https://github.com/taza-ae/uae-place-names-bench) • [portal](https://taza.ae/open-data/) | Public (CC BY 4.0) |
+| Dubai-Housing-Docs-Bench | 600 synthetic bilingual EN/AR Dubai tenancy contracts, utility bills, receipts, and cheques (scans & photos) for OCR/VLM extraction | Document OCR | [data](https://huggingface.co/datasets/taza-ae/dubai-housing-docs-bench) • [repo](https://github.com/taza-ae/dubai-housing-docs-bench) • [portal](https://taza.ae/open-data/) | Public (CC BY 4.0) |
+| UAE-Arabic-Amounts | 1,501 UAE dirham cheque amounts & 1,136 whole numbers in Arabic/English words with grammar rules and deterministic scorer | Arabic Numerals / Finance | [data](https://huggingface.co/datasets/taza-ae/uae-arabic-amounts) • [repo](https://github.com/taza-ae/uae-arabic-amounts) • [portal](https://taza.ae/open-data/) | Public (CC BY 4.0) |
 
 ---
 
