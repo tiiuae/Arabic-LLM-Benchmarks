@@ -93,7 +93,7 @@ This repository accompanies our systematic survey of **64 Arabic LLM evaluation 
 | MedAraBench | 2026 | MedAraBench: Large-Scale Arabic Medical Question Answering Dataset and Benchmark | Medical | 24k | [paper](https://arxiv.org/abs/2602.01714) • [repo](https://github.com/nyuad-cai/MedAraBench) | Full | S |
 | IslamicMMLU | 2026 | IslamicMMLU: A Benchmark for Evaluating LLMs on Islamic Knowledge | Religion | 10.1k | [paper](https://arxiv.org/abs/2603.23750) | Full | S |
 | QuranicMMLU | 2026 | QuranicMMLU: A Cognitively-Aware Benchmark for Evaluating Generative AI Solutions on Quranic Linguistic Knowledge | Religion | 980 | [paper](https://arxiv.org/abs/2609.22038) | Private | E |
-| SAHM | 2026 | SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning | Finance | 14.3k | [paper](https://aclanthology.org/2026.acl-long.1593/) | Full | S |
+| SAHM | 2026 | SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning | Finance | 14.4k | [paper](https://aclanthology.org/2026.acl-long.1593/) | Full | S |
 
 ### <a name="dedicated-reasoning"></a>Dedicated Reasoning (2)
 | Name | Year | Paper / Benchmark | Focus | Size | Links | Access | Readiness |
@@ -117,7 +117,7 @@ This repository accompanies our systematic survey of **64 Arabic LLM evaluation 
 | Saudi-Alignment | 2025 | Saudi-Alignment Benchmark: Assessing LLMs Alignment with Cultural Norms and Domain Knowledge | Saudi Norms | 0.8k | [paper](https://aclanthology.org/2025.arabicnlp-main.11/) | Private | E |
 | SaudiCulture | 2025 | SaudiCulture: A Benchmark for Evaluating LLMs' Cultural Competence within Saudi Arabia | Saudi Culture | 0.4k | [paper](https://doi.org/10.1007/s44443-025-00137-9) | Private | E |
 | TounsiBench | 2025 | TounsiBench: Benchmarking Large Language Models for Tunisian Arabic | Tunisian Dialect & Culture | 0.7k | [paper](https://aclanthology.org/2025.emnlp-main.1756/) | Data-Only | D |
-| DialectalArabicMMLU | 2026 | DialectalArabicMMLU: Benchmarking Dialectal Capabilities in Arabic and Multilingual LMs | 5-Dialect Knowledge QA | 21.9k | [paper](https://arxiv.org/abs/2510.27543) • [data](https://huggingface.co/datasets/MBZUAI/Dialectal-Arabic-MMLU) | Data-Only | D |
+| DialectalArabicMMLU | 2026 | DialectalArabicMMLU: Benchmarking Dialectal Capabilities in Arabic and Multilingual LMs | 5-Dialect Knowledge QA | 18.8k Arabic (21.9k incl. EN) | [paper](https://arxiv.org/abs/2510.27543) • [data](https://huggingface.co/datasets/MBZUAI/Dialectal-Arabic-MMLU) | Data-Only | D |
 | ArabicCulturalQA | 2026 | Beyond MCQ: An Open-Ended Arabic Cultural QA Benchmark with Dialect Variants | Open-Ended Cultural QA | 45k | [paper](https://arxiv.org/abs/2510.24328) | Data-Only | D |
 | YemeniProverbs | 2026 | A Benchmark Corpus of Yemeni Proverbs for Figurative and Cultural Language Modeling | Yemeni Proverbs | 5.2k | [paper](https://doi.org/10.1038/s41597-026-07234-y) | Data-Only | E |
 | Kinayat | 2026 | Beyond Understanding: Evaluating the Pragmatic Gap in LLMs' Cultural Processing of Figurative Language | Egyptian Figurative Proverbs | 325 | [paper](https://aclanthology.org/2026.eacl-long.341/) | Data-Only | D |
@@ -133,13 +133,13 @@ This repository accompanies our systematic survey of **64 Arabic LLM evaluation 
 | AraTrust | 2024 | AraTrust: An Evaluation of Trustworthiness for LLMs in Arabic | Safety & Trust | 0.52k | [paper](https://arxiv.org/abs/2403.09017) • [data](https://huggingface.co/datasets/asas-ai/AraTrust) | Full | D |
 | CamelEval | 2025 | CamelEval: Advancing Benchmarks for Arabic Language Models in Generative Tasks | Instruction Following | 1.6k | [paper](https://doi.org/10.1109/ACCESS.2025.3646336) • [preprint](https://arxiv.org/abs/2409.12623) | Data-Only | D |
 | Arabic Safeguard Dataset | 2025 | Arabic Dataset for LLM Safeguard Evaluation | Safety | 5.8k | [paper](https://arxiv.org/abs/2410.17040) • [repo](https://github.com/mbzuai-nlp/Arabic_safety_evaluation) | Full | S |
-| AraSafe | 2025 | AraSafe: Benchmarking Safety in Arabic LLMs | Safety Detection | 12k | [paper](https://aclanthology.org/2025.findings-emnlp.529/) | Full | S |
+| AraSafe | 2025 | AraSafe: Benchmarking Safety in Arabic LLMs | Safety Detection | 24.4k (12.1k test + 12.3k syn.) | [paper](https://aclanthology.org/2025.findings-emnlp.529/) | Full | S |
 | ASAS (Arabic Safety Index) | 2025 | Redteaming Frontier LLMs with AI Astrolabe Arabic Safety Index (ASAS) | Safety | 0.8k | [blog](https://www.aiastrolabe.com/post/redteaming-frontier-llms-with-ai-astrolabe-arabic-safety-index-asas) | Private | E |
 | AraIFEval | 2025 | AraEval: An Arabic Multi-Task Evaluation Suite (Instruction-Following Track) | Instruction Following | 536 | [paper](https://aclanthology.org/2025.emnlp-main.1679/) | Data-Only | D |
 | AraTruthfulQA | 2025 | AraEval: An Arabic Multi-Task Evaluation Suite (Truthfulness Track) | Truthfulness | 536 | [paper](https://aclanthology.org/2025.emnlp-main.1679/) | Data-Only | D |
 | AraHalluEval | 2025 | AraHalluEval: A Fine-Grained Hallucination Evaluation Framework for Arabic LLMs | Hallucination | 1.1k | [paper](https://arxiv.org/abs/2509.04656) • [repo](https://github.com/aishaalansari57/AraHalluEval) | Full (Human-judged) | D |
 | HalluVerse25 | 2025 | HalluVerse25: Fine-Grained Multilingual Benchmark Dataset for LLM Hallucinations | Hallucination | 0.8k | [paper](https://arxiv.org/abs/2503.07833) | Private | E |
-| HalluScore | 2026 | HalluScore: Large Language Model Hallucination Question Answering Benchmark | Hallucination | 827 | [paper](https://arxiv.org/abs/2605.17007) | Full | D |
+| HalluScore | 2026 | HalluScore: Large Language Model Hallucination Question Answering Benchmark | Hallucination | 827 | [paper](https://arxiv.org/abs/2605.17007) | Partial (Human-Judged) | D |
 | HalluTruthQA | 2026 | HalluTruthQA: A Fine-Grained Benchmark for Hallucination Detection, Localization, and Explanation | Hallucination | 2.4k | [paper](https://arxiv.org/abs/2607.20219) | Full | S |
 | ArabicDialectSafety | 2026 | ArabicDialectSafety: A Dialect-Aware Benchmark for Arabic Content Safety Classification | Safety & Dialect | 24.1k | [paper](https://arxiv.org/abs/2608.01291) | Full | S |
 
